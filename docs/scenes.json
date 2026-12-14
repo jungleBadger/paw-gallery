@@ -338,6 +338,32 @@
     }
   },
   {
+    "id": "she-sees-something",
+    "title": "She Sees Something",
+    "styles": {
+      "ghibli": {
+        "day": "art/she-sees-something/ghibli-day-7666636502f1.webp",
+        "night": "art/she-sees-something/ghibli-night-7fbc6809dee6.webp"
+      },
+      "realistic": {
+        "day": "art/she-sees-something/realistic-day-cee8c544536c.webp",
+        "night": "art/she-sees-something/realistic-night-f277c375cc09.webp"
+      },
+      "cyberpunk": {
+        "day": "art/she-sees-something/cyberpunk-day-ae86e22ce614.webp",
+        "night": "art/she-sees-something/cyberpunk-night-84b4462d25f6.webp"
+      },
+      "tarsila": {
+        "day": "art/she-sees-something/tarsila-day-080804343cb9.webp",
+        "night": "art/she-sees-something/tarsila-night-9a82d52bd4da.webp"
+      },
+      "pop": {
+        "day": "art/she-sees-something/pop-day-4ccc564cabc2.webp",
+        "night": "art/she-sees-something/pop-night-a417d14b0a2a.webp"
+      }
+    }
+  },
+  {
     "id": "supper-for-two",
     "title": "Supper for Two",
     "styles": {
