@@ -14,6 +14,10 @@
       "cyberpunk": {
         "day": "art/a-paw-around-you/cyberpunk-day-ba31f7f8bbeb.webp",
         "night": "art/a-paw-around-you/cyberpunk-night-6ee448ef611e.webp"
+      },
+      "tarsila": {
+        "day": "art/a-paw-around-you/tarsila-day-13fe11aa461e.webp",
+        "night": "art/a-paw-around-you/tarsila-night-1c59c6589795.webp"
       }
     }
   },
@@ -32,6 +36,10 @@
       "cyberpunk": {
         "day": "art/at-the-doorstep/cyberpunk-day-22717ad6fa2c.webp",
         "night": "art/at-the-doorstep/cyberpunk-night-e56a7df7f622.webp"
+      },
+      "tarsila": {
+        "day": "art/at-the-doorstep/tarsila-day-8114417d3e1a.webp",
+        "night": "art/at-the-doorstep/tarsila-night-0d03a63a74a1.webp"
       }
     }
   },
@@ -50,6 +58,10 @@
       "cyberpunk": {
         "day": "art/carport-lookout/cyberpunk-day-202720a76b8a.webp",
         "night": "art/carport-lookout/cyberpunk-night-123bff11ee50.webp"
+      },
+      "tarsila": {
+        "day": "art/carport-lookout/tarsila-day-cff983cd39e9.webp",
+        "night": "art/carport-lookout/tarsila-night-c1cea689a123.webp"
       }
     }
   },
@@ -68,6 +80,10 @@
       "cyberpunk": {
         "day": "art/flowerpot-hideaway/cyberpunk-day-92e349974f19.webp",
         "night": "art/flowerpot-hideaway/cyberpunk-night-4933cb287a63.webp"
+      },
+      "tarsila": {
+        "day": "art/flowerpot-hideaway/tarsila-day-92b275d7ba83.webp",
+        "night": "art/flowerpot-hideaway/tarsila-night-61de47da38fd.webp"
       }
     }
   },
@@ -86,6 +102,10 @@
       "cyberpunk": {
         "day": "art/garden-fireflies/cyberpunk-day-2588f3fb9dc0.webp",
         "night": "art/garden-fireflies/cyberpunk-night-45a541f44490.webp"
+      },
+      "tarsila": {
+        "day": "art/garden-fireflies/tarsila-day-cdd14c1dd6a1.webp",
+        "night": "art/garden-fireflies/tarsila-night-8046cfcc3918.webp"
       }
     }
   },
@@ -104,6 +124,10 @@
       "cyberpunk": {
         "day": "art/gatinha-do-matinho/cyberpunk-day-fafa66a97796.webp",
         "night": "art/gatinha-do-matinho/cyberpunk-night-a2fd71a1eda5.webp"
+      },
+      "tarsila": {
+        "day": "art/gatinha-do-matinho/tarsila-day-90fd811a04b4.webp",
+        "night": "art/gatinha-do-matinho/tarsila-night-f27ebb29dc30.webp"
       }
     }
   },
@@ -122,6 +146,10 @@
       "cyberpunk": {
         "day": "art/karsu/cyberpunk-day-0e7ec9447b1e.webp",
         "night": "art/karsu/cyberpunk-night-d60fd502f21f.webp"
+      },
+      "tarsila": {
+        "day": "art/karsu/tarsila-day-4ce4b8c75db8.webp",
+        "night": "art/karsu/tarsila-night-fbb05fa5b3e0.webp"
       }
     }
   },
@@ -140,6 +168,10 @@
       "cyberpunk": {
         "day": "art/moonlit-pond/cyberpunk-day-f19c84f5f961.webp",
         "night": "art/moonlit-pond/cyberpunk-night-bc0c71da2e0a.webp"
+      },
+      "tarsila": {
+        "day": "art/moonlit-pond/tarsila-day-86c37ea3f5ce.webp",
+        "night": "art/moonlit-pond/tarsila-night-d0a28e801cc7.webp"
       }
     }
   },
@@ -158,6 +190,10 @@
       "cyberpunk": {
         "day": "art/noturninha-at-the-patio-door/cyberpunk-day-cf78ecac023f.webp",
         "night": "art/noturninha-at-the-patio-door/cyberpunk-night-e19d85fb0f4b.webp"
+      },
+      "tarsila": {
+        "day": "art/noturninha-at-the-patio-door/tarsila-day-17f44a67684e.webp",
+        "night": "art/noturninha-at-the-patio-door/tarsila-night-826d283e1242.webp"
       }
     }
   },
@@ -176,6 +212,10 @@
       "cyberpunk": {
         "day": "art/noturninha-looks-up/cyberpunk-day-7e33739ec8a6.webp",
         "night": "art/noturninha-looks-up/cyberpunk-night-a9a6a79b6ec7.webp"
+      },
+      "tarsila": {
+        "day": "art/noturninha-looks-up/tarsila-day-fd76f98c7616.webp",
+        "night": "art/noturninha-looks-up/tarsila-night-49c2ca60db0d.webp"
       }
     }
   },
@@ -194,6 +234,10 @@
       "cyberpunk": {
         "day": "art/pencil-case-patrol/cyberpunk-day-1f221749114e.webp",
         "night": "art/pencil-case-patrol/cyberpunk-night-a2dfff1887f0.webp"
+      },
+      "tarsila": {
+        "day": "art/pencil-case-patrol/tarsila-day-539bc433dde5.webp",
+        "night": "art/pencil-case-patrol/tarsila-night-9e989c3d46cf.webp"
       }
     }
   },
@@ -212,6 +256,10 @@
       "cyberpunk": {
         "day": "art/popa-on-the-gatepost/cyberpunk-day-e1704617950e.webp",
         "night": "art/popa-on-the-gatepost/cyberpunk-night-2e6203a9de7f.webp"
+      },
+      "tarsila": {
+        "day": "art/popa-on-the-gatepost/tarsila-day-c8c3b4ac7ff6.webp",
+        "night": "art/popa-on-the-gatepost/tarsila-night-74afa91bf036.webp"
       }
     }
   },
@@ -230,6 +278,10 @@
       "cyberpunk": {
         "day": "art/potted-patio/cyberpunk-day-f93bc1054219.webp",
         "night": "art/potted-patio/cyberpunk-night-def3253699d0.webp"
+      },
+      "tarsila": {
+        "day": "art/potted-patio/tarsila-day-05c64dbca726.webp",
+        "night": "art/potted-patio/tarsila-night-b07ecb54685b.webp"
       }
     }
   },
@@ -248,6 +300,10 @@
       "cyberpunk": {
         "day": "art/supper-for-two/cyberpunk-day-15e667271a49.webp",
         "night": "art/supper-for-two/cyberpunk-night-a10b31b2226c.webp"
+      },
+      "tarsila": {
+        "day": "art/supper-for-two/tarsila-day-8523dc02dd38.webp",
+        "night": "art/supper-for-two/tarsila-night-72412fe2d074.webp"
       }
     }
   },
@@ -266,6 +322,10 @@
       "cyberpunk": {
         "day": "art/the-clover-curl/cyberpunk-day-fae9c25de8bc.webp",
         "night": "art/the-clover-curl/cyberpunk-night-816d4c491918.webp"
+      },
+      "tarsila": {
+        "day": "art/the-clover-curl/tarsila-day-f67b9f72207f.webp",
+        "night": "art/the-clover-curl/tarsila-night-e621495bf3c1.webp"
       }
     }
   },
@@ -284,6 +344,10 @@
       "cyberpunk": {
         "day": "art/through-the-glass/cyberpunk-day-2da0312f7aa8.webp",
         "night": "art/through-the-glass/cyberpunk-night-ad624b570929.webp"
+      },
+      "tarsila": {
+        "day": "art/through-the-glass/tarsila-day-4ccfff04cea3.webp",
+        "night": "art/through-the-glass/tarsila-night-e68b4bdbb7b2.webp"
       }
     }
   },
@@ -302,6 +366,10 @@
       "cyberpunk": {
         "day": "art/through-the-pepper-leaves/cyberpunk-day-a8e0500db59c.webp",
         "night": "art/through-the-pepper-leaves/cyberpunk-night-c4cf9612fd3f.webp"
+      },
+      "tarsila": {
+        "day": "art/through-the-pepper-leaves/tarsila-day-d59aff9a8c65.webp",
+        "night": "art/through-the-pepper-leaves/tarsila-night-93108277606b.webp"
       }
     }
   },
@@ -320,6 +388,10 @@
       "cyberpunk": {
         "day": "art/tigra-karsu/cyberpunk-day-f71a33adc1c1.webp",
         "night": "art/tigra-karsu/cyberpunk-night-08fa5a1cc8fa.webp"
+      },
+      "tarsila": {
+        "day": "art/tigra-karsu/tarsila-day-067750dbce36.webp",
+        "night": "art/tigra-karsu/tarsila-night-33a97124be97.webp"
       }
     }
   },
@@ -338,6 +410,10 @@
       "cyberpunk": {
         "day": "art/tiromilho-at-the-garden-step/cyberpunk-day-46d5d6d4d43f.webp",
         "night": "art/tiromilho-at-the-garden-step/cyberpunk-night-c0346a0239d3.webp"
+      },
+      "tarsila": {
+        "day": "art/tiromilho-at-the-garden-step/tarsila-day-6dc6d943136c.webp",
+        "night": "art/tiromilho-at-the-garden-step/tarsila-night-34452796067b.webp"
       }
     }
   },
@@ -356,6 +432,10 @@
       "cyberpunk": {
         "day": "art/veranda-siesta/cyberpunk-day-b6775988bcd2.webp",
         "night": "art/veranda-siesta/cyberpunk-night-9d57bf613403.webp"
+      },
+      "tarsila": {
+        "day": "art/veranda-siesta/tarsila-day-cc8bee9e28f2.webp",
+        "night": "art/veranda-siesta/tarsila-night-79aefd777ecd.webp"
       }
     }
   }

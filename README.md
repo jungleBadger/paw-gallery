@@ -4,7 +4,7 @@
 
 Pick a scene and a style, then drag the divider between day and night. Copy the address to share the exact view.
 
-Use the left and right arrow keys to change scenes. Press **1**, **2** or **3** to change styles, **D** or **N** for day or night, **S** for the split view and **F** for full screen.
+Use the left and right arrow keys to change scenes. Press **1** for Ghibli, **2** for Realistic, **3** for Cyberpunk or **4** for [Tarsila do Amaral](https://junglebadger.github.io/paw-gallery/#the-clover-curl/tarsila/split/48), **D** or **N** for day or night, **S** for the split view and **F** for full screen.
 
 ## Publishing
 

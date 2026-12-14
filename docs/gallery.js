@@ -13,7 +13,7 @@ async function catalog() {
     }
 }
 const scenes = await catalog();
-const names = {ghibli:'Ghibli',realistic:'Realistic',cyberpunk:'Cyberpunk'};
+const names = {ghibli:'Ghibli',realistic:'Realistic',cyberpunk:'Cyberpunk',tarsila:'Tarsila'};
 const styles = Object.keys(names), select = $('scene'), figure = document.querySelector('figure');
 const buttons = new Map(), frames = new Map();
 let index, phase, preferred, chosen, split, request, comparison;
@@ -90,7 +90,7 @@ async function show() {
     for (const [style, button] of buttons) {
         button.setAttribute('aria-pressed',style === chosen);
         button.disabled = !frames.has(style);
-        button.title = button.disabled ? 'Unavailable for this scene' : names[style]+' ('+(styles.indexOf(style)+1)+')';
+        button.title = button.disabled ? 'Unavailable for this scene' : (style==='tarsila'?'Tarsila do Amaral':names[style])+' ('+(styles.indexOf(style)+1)+')';
     }
     updateTime();
     $('compare').disabled = !chosen;
@@ -215,7 +215,7 @@ document.onkeydown=e=>{
         if (e.key==='ArrowRight') step(1);
         if (e.key==='ArrowLeft') step(-1);
     }
-    if (['1','2','3'].includes(e.key)) choose(styles[Number(e.key)-1]);
+    if (/^[1-4]$/.test(e.key)) choose(styles[Number(e.key)-1]);
     const key=e.key.toLowerCase();
     if (key==='d' || key==='n') setPhase(key==='d'?'day':'night');
     if (key==='s' && !e.repeat && !$('compare').disabled) setPhase(split?phase:'split');
