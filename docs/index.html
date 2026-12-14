@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Explore Paw’s cat wallpapers in Ghibli, Realistic, Cyberpunk and Tarsila do Amaral styles. Slide between day and night.">
+<meta name="description" content="Explore Paw’s cat wallpapers in Ghibli, Realistic, Cyberpunk, Tarsila do Amaral and Pop Art styles. Slide between day and night.">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="./paw.svg">
 <title>Paw · Wallpaper gallery</title>
@@ -73,7 +73,7 @@ footer canvas{width:76px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;ba
  select{font-size:16px}
  #num{font-size:11px;margin-left:1px}
  figure{height:min(calc((100vw - 24px) / var(--ratio,1.777778)),100svh - 262px);min-height:146px}
- footer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:520px;width:100%;margin:auto;gap:4px}
+ footer{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:640px;width:100%;margin:auto;gap:4px}
  footer button{padding:6px;flex-direction:column;gap:6px;font-size:13px}
  footer canvas{width:100%}
  .brand{font-size:21px}.group button{padding:0 10px}
@@ -95,7 +95,9 @@ footer canvas{width:76px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;ba
  footer button{min-height:38px;flex-direction:row}
  footer canvas{width:40px}
 }
-@media(max-height:420px) and (max-width:560px){footer canvas{display:none}}
+@media(max-width:970px) and (min-width:781px){footer button{gap:6px;padding:6px 9px}footer canvas{width:54px}}
+@media(max-width:460px){footer button{padding:4px 1px;font-size:clamp(10px,2.75vw,12px);letter-spacing:-.25px}}
+@media(max-height:540px) and (max-width:760px){footer canvas{display:none}}
 @media(max-height:540px) and (min-width:781px){main{min-height:330px;padding-block:8px;gap:6px}}
 @media(prefers-reduced-motion:reduce){button,select{transition:none}}
 </style>

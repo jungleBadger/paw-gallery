@@ -18,6 +18,10 @@
       "tarsila": {
         "day": "art/a-paw-around-you/tarsila-day-13fe11aa461e.webp",
         "night": "art/a-paw-around-you/tarsila-night-1c59c6589795.webp"
+      },
+      "pop": {
+        "day": "art/a-paw-around-you/pop-day-6414582503ee.webp",
+        "night": "art/a-paw-around-you/pop-night-e5fc20b231f3.webp"
       }
     }
   },
@@ -40,6 +44,10 @@
       "tarsila": {
         "day": "art/at-the-doorstep/tarsila-day-8114417d3e1a.webp",
         "night": "art/at-the-doorstep/tarsila-night-0d03a63a74a1.webp"
+      },
+      "pop": {
+        "day": "art/at-the-doorstep/pop-day-6f523c3fd67d.webp",
+        "night": "art/at-the-doorstep/pop-night-2494c9f7a588.webp"
       }
     }
   },
@@ -62,6 +70,10 @@
       "tarsila": {
         "day": "art/carport-lookout/tarsila-day-cff983cd39e9.webp",
         "night": "art/carport-lookout/tarsila-night-c1cea689a123.webp"
+      },
+      "pop": {
+        "day": "art/carport-lookout/pop-day-ccdbe5c40ea3.webp",
+        "night": "art/carport-lookout/pop-night-012cbdba9bf4.webp"
       }
     }
   },
@@ -84,6 +96,10 @@
       "tarsila": {
         "day": "art/flowerpot-hideaway/tarsila-day-92b275d7ba83.webp",
         "night": "art/flowerpot-hideaway/tarsila-night-61de47da38fd.webp"
+      },
+      "pop": {
+        "day": "art/flowerpot-hideaway/pop-day-97627696b400.webp",
+        "night": "art/flowerpot-hideaway/pop-night-bcfcec071cab.webp"
       }
     }
   },
@@ -106,6 +122,10 @@
       "tarsila": {
         "day": "art/garden-fireflies/tarsila-day-cdd14c1dd6a1.webp",
         "night": "art/garden-fireflies/tarsila-night-8046cfcc3918.webp"
+      },
+      "pop": {
+        "day": "art/garden-fireflies/pop-day-87b6f4c27d2a.webp",
+        "night": "art/garden-fireflies/pop-night-7b9b3c14928c.webp"
       }
     }
   },
@@ -128,6 +148,10 @@
       "tarsila": {
         "day": "art/gatinha-do-matinho/tarsila-day-90fd811a04b4.webp",
         "night": "art/gatinha-do-matinho/tarsila-night-f27ebb29dc30.webp"
+      },
+      "pop": {
+        "day": "art/gatinha-do-matinho/pop-day-0488557587ee.webp",
+        "night": "art/gatinha-do-matinho/pop-night-636811774899.webp"
       }
     }
   },
@@ -150,6 +174,10 @@
       "tarsila": {
         "day": "art/karsu/tarsila-day-4ce4b8c75db8.webp",
         "night": "art/karsu/tarsila-night-fbb05fa5b3e0.webp"
+      },
+      "pop": {
+        "day": "art/karsu/pop-day-461a9194b40b.webp",
+        "night": "art/karsu/pop-night-d4fbba5053d9.webp"
       }
     }
   },
@@ -172,6 +200,10 @@
       "tarsila": {
         "day": "art/moonlit-pond/tarsila-day-86c37ea3f5ce.webp",
         "night": "art/moonlit-pond/tarsila-night-d0a28e801cc7.webp"
+      },
+      "pop": {
+        "day": "art/moonlit-pond/pop-day-9cb038212780.webp",
+        "night": "art/moonlit-pond/pop-night-cd45c935d2ba.webp"
       }
     }
   },
@@ -194,6 +226,10 @@
       "tarsila": {
         "day": "art/noturninha-at-the-patio-door/tarsila-day-17f44a67684e.webp",
         "night": "art/noturninha-at-the-patio-door/tarsila-night-826d283e1242.webp"
+      },
+      "pop": {
+        "day": "art/noturninha-at-the-patio-door/pop-day-fdfc6560bd50.webp",
+        "night": "art/noturninha-at-the-patio-door/pop-night-c8d568cf2cd1.webp"
       }
     }
   },
@@ -216,6 +252,10 @@
       "tarsila": {
         "day": "art/noturninha-looks-up/tarsila-day-fd76f98c7616.webp",
         "night": "art/noturninha-looks-up/tarsila-night-49c2ca60db0d.webp"
+      },
+      "pop": {
+        "day": "art/noturninha-looks-up/pop-day-832b411ead8c.webp",
+        "night": "art/noturninha-looks-up/pop-night-bcd2b269b802.webp"
       }
     }
   },
@@ -238,6 +278,10 @@
       "tarsila": {
         "day": "art/pencil-case-patrol/tarsila-day-539bc433dde5.webp",
         "night": "art/pencil-case-patrol/tarsila-night-9e989c3d46cf.webp"
+      },
+      "pop": {
+        "day": "art/pencil-case-patrol/pop-day-0ca1e532817f.webp",
+        "night": "art/pencil-case-patrol/pop-night-96259c02676d.webp"
       }
     }
   },
@@ -260,6 +304,10 @@
       "tarsila": {
         "day": "art/popa-on-the-gatepost/tarsila-day-c8c3b4ac7ff6.webp",
         "night": "art/popa-on-the-gatepost/tarsila-night-74afa91bf036.webp"
+      },
+      "pop": {
+        "day": "art/popa-on-the-gatepost/pop-day-c17fe3d6f1ef.webp",
+        "night": "art/popa-on-the-gatepost/pop-night-fd1bd4a17e6d.webp"
       }
     }
   },
@@ -282,6 +330,10 @@
       "tarsila": {
         "day": "art/potted-patio/tarsila-day-05c64dbca726.webp",
         "night": "art/potted-patio/tarsila-night-b07ecb54685b.webp"
+      },
+      "pop": {
+        "day": "art/potted-patio/pop-day-81b9fc7d9d33.webp",
+        "night": "art/potted-patio/pop-night-70661abc9c85.webp"
       }
     }
   },
@@ -304,6 +356,10 @@
       "tarsila": {
         "day": "art/supper-for-two/tarsila-day-8523dc02dd38.webp",
         "night": "art/supper-for-two/tarsila-night-72412fe2d074.webp"
+      },
+      "pop": {
+        "day": "art/supper-for-two/pop-day-4dd4853380f3.webp",
+        "night": "art/supper-for-two/pop-night-eef563a064f6.webp"
       }
     }
   },
@@ -326,6 +382,10 @@
       "tarsila": {
         "day": "art/the-clover-curl/tarsila-day-f67b9f72207f.webp",
         "night": "art/the-clover-curl/tarsila-night-e621495bf3c1.webp"
+      },
+      "pop": {
+        "day": "art/the-clover-curl/pop-day-22b95828d073.webp",
+        "night": "art/the-clover-curl/pop-night-68e9d5ce60c2.webp"
       }
     }
   },
@@ -348,6 +408,10 @@
       "tarsila": {
         "day": "art/through-the-glass/tarsila-day-4ccfff04cea3.webp",
         "night": "art/through-the-glass/tarsila-night-e68b4bdbb7b2.webp"
+      },
+      "pop": {
+        "day": "art/through-the-glass/pop-day-b36d53aaa1ee.webp",
+        "night": "art/through-the-glass/pop-night-da058d2f385f.webp"
       }
     }
   },
@@ -370,6 +434,10 @@
       "tarsila": {
         "day": "art/through-the-pepper-leaves/tarsila-day-d59aff9a8c65.webp",
         "night": "art/through-the-pepper-leaves/tarsila-night-93108277606b.webp"
+      },
+      "pop": {
+        "day": "art/through-the-pepper-leaves/pop-day-63e0e218d511.webp",
+        "night": "art/through-the-pepper-leaves/pop-night-775aa5286ff0.webp"
       }
     }
   },
@@ -392,6 +460,10 @@
       "tarsila": {
         "day": "art/tigra-karsu/tarsila-day-067750dbce36.webp",
         "night": "art/tigra-karsu/tarsila-night-33a97124be97.webp"
+      },
+      "pop": {
+        "day": "art/tigra-karsu/pop-day-e8309f886975.webp",
+        "night": "art/tigra-karsu/pop-night-9329f5f6adda.webp"
       }
     }
   },
@@ -414,6 +486,10 @@
       "tarsila": {
         "day": "art/tiromilho-at-the-garden-step/tarsila-day-6dc6d943136c.webp",
         "night": "art/tiromilho-at-the-garden-step/tarsila-night-34452796067b.webp"
+      },
+      "pop": {
+        "day": "art/tiromilho-at-the-garden-step/pop-day-2e64181bad89.webp",
+        "night": "art/tiromilho-at-the-garden-step/pop-night-9605c4e57b1f.webp"
       }
     }
   },
@@ -436,6 +512,10 @@
       "tarsila": {
         "day": "art/veranda-siesta/tarsila-day-cc8bee9e28f2.webp",
         "night": "art/veranda-siesta/tarsila-night-79aefd777ecd.webp"
+      },
+      "pop": {
+        "day": "art/veranda-siesta/pop-day-6d4bee590bcf.webp",
+        "night": "art/veranda-siesta/pop-night-19f74b13e33f.webp"
       }
     }
   }

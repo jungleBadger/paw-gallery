@@ -13,7 +13,7 @@ async function catalog() {
     }
 }
 const scenes = await catalog();
-const names = {ghibli:'Ghibli',realistic:'Realistic',cyberpunk:'Cyberpunk',tarsila:'Tarsila'};
+const names = {ghibli:'Ghibli',realistic:'Realistic',cyberpunk:'Cyberpunk',tarsila:'Tarsila',pop:'Pop Art'};
 const styles = Object.keys(names), select = $('scene'), figure = document.querySelector('figure');
 const buttons = new Map(), frames = new Map();
 let index, phase, preferred, chosen, split, request, comparison;
@@ -215,7 +215,7 @@ document.onkeydown=e=>{
         if (e.key==='ArrowRight') step(1);
         if (e.key==='ArrowLeft') step(-1);
     }
-    if (/^[1-4]$/.test(e.key)) choose(styles[Number(e.key)-1]);
+    if (/^[1-9]$/.test(e.key) && Number(e.key) <= styles.length) choose(styles[Number(e.key)-1]);
     const key=e.key.toLowerCase();
     if (key==='d' || key==='n') setPhase(key==='d'?'day':'night');
     if (key==='s' && !e.repeat && !$('compare').disabled) setPhase(split?phase:'split');
