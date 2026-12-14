@@ -1,0 +1,362 @@
+[
+  {
+    "id": "a-paw-around-you",
+    "title": "A Paw Around You",
+    "styles": {
+      "ghibli": {
+        "day": "art/a-paw-around-you/ghibli-day-965ea977aed5.webp",
+        "night": "art/a-paw-around-you/ghibli-night-f425bf26ed55.webp"
+      },
+      "realistic": {
+        "day": "art/a-paw-around-you/realistic-day-1f261c7c0692.webp",
+        "night": "art/a-paw-around-you/realistic-night-d6220b9d5b40.webp"
+      },
+      "cyberpunk": {
+        "day": "art/a-paw-around-you/cyberpunk-day-ba31f7f8bbeb.webp",
+        "night": "art/a-paw-around-you/cyberpunk-night-6ee448ef611e.webp"
+      }
+    }
+  },
+  {
+    "id": "at-the-doorstep",
+    "title": "At the Doorstep",
+    "styles": {
+      "ghibli": {
+        "day": "art/at-the-doorstep/ghibli-day-b702a801be33.webp",
+        "night": "art/at-the-doorstep/ghibli-night-5650c50fe346.webp"
+      },
+      "realistic": {
+        "day": "art/at-the-doorstep/realistic-day-9ea3c962367b.webp",
+        "night": "art/at-the-doorstep/realistic-night-b2b7d1b83748.webp"
+      },
+      "cyberpunk": {
+        "day": "art/at-the-doorstep/cyberpunk-day-22717ad6fa2c.webp",
+        "night": "art/at-the-doorstep/cyberpunk-night-e56a7df7f622.webp"
+      }
+    }
+  },
+  {
+    "id": "carport-lookout",
+    "title": "Carport Lookout",
+    "styles": {
+      "ghibli": {
+        "day": "art/carport-lookout/ghibli-day-b2a432956a73.webp",
+        "night": "art/carport-lookout/ghibli-night-65df873f3f70.webp"
+      },
+      "realistic": {
+        "day": "art/carport-lookout/realistic-day-2ac7b9ae1190.webp",
+        "night": "art/carport-lookout/realistic-night-ff46d0e3e2b9.webp"
+      },
+      "cyberpunk": {
+        "day": "art/carport-lookout/cyberpunk-day-202720a76b8a.webp",
+        "night": "art/carport-lookout/cyberpunk-night-123bff11ee50.webp"
+      }
+    }
+  },
+  {
+    "id": "flowerpot-hideaway",
+    "title": "Flowerpot Hideaway",
+    "styles": {
+      "ghibli": {
+        "day": "art/flowerpot-hideaway/ghibli-day-c32b8581509d.webp",
+        "night": "art/flowerpot-hideaway/ghibli-night-819746b401d0.webp"
+      },
+      "realistic": {
+        "day": "art/flowerpot-hideaway/realistic-day-a317caef6c51.webp",
+        "night": "art/flowerpot-hideaway/realistic-night-95347245b534.webp"
+      },
+      "cyberpunk": {
+        "day": "art/flowerpot-hideaway/cyberpunk-day-92e349974f19.webp",
+        "night": "art/flowerpot-hideaway/cyberpunk-night-4933cb287a63.webp"
+      }
+    }
+  },
+  {
+    "id": "garden-fireflies",
+    "title": "Garden & Fireflies",
+    "styles": {
+      "ghibli": {
+        "day": "art/garden-fireflies/ghibli-day-8c558bfa6bfc.webp",
+        "night": "art/garden-fireflies/ghibli-night-ab1f9597c22d.webp"
+      },
+      "realistic": {
+        "day": "art/garden-fireflies/realistic-day-67eb498de742.webp",
+        "night": "art/garden-fireflies/realistic-night-aa3c78822d96.webp"
+      },
+      "cyberpunk": {
+        "day": "art/garden-fireflies/cyberpunk-day-2588f3fb9dc0.webp",
+        "night": "art/garden-fireflies/cyberpunk-night-45a541f44490.webp"
+      }
+    }
+  },
+  {
+    "id": "gatinha-do-matinho",
+    "title": "Gatinha do Matinho",
+    "styles": {
+      "ghibli": {
+        "day": "art/gatinha-do-matinho/ghibli-day-ea30d0fd90bf.webp",
+        "night": "art/gatinha-do-matinho/ghibli-night-0abb9cfdc091.webp"
+      },
+      "realistic": {
+        "day": "art/gatinha-do-matinho/realistic-day-13b503b137e3.webp",
+        "night": "art/gatinha-do-matinho/realistic-night-15824b61bd5f.webp"
+      },
+      "cyberpunk": {
+        "day": "art/gatinha-do-matinho/cyberpunk-day-fafa66a97796.webp",
+        "night": "art/gatinha-do-matinho/cyberpunk-night-a2fd71a1eda5.webp"
+      }
+    }
+  },
+  {
+    "id": "karsu",
+    "title": "Karsu",
+    "styles": {
+      "ghibli": {
+        "day": "art/karsu/ghibli-day-067a5418c483.webp",
+        "night": "art/karsu/ghibli-night-72af519248d9.webp"
+      },
+      "realistic": {
+        "day": "art/karsu/realistic-day-e91fda49b2d8.webp",
+        "night": "art/karsu/realistic-night-2df3d4a84851.webp"
+      },
+      "cyberpunk": {
+        "day": "art/karsu/cyberpunk-day-0e7ec9447b1e.webp",
+        "night": "art/karsu/cyberpunk-night-d60fd502f21f.webp"
+      }
+    }
+  },
+  {
+    "id": "moonlit-pond",
+    "title": "Moonlit Pond",
+    "styles": {
+      "ghibli": {
+        "day": "art/moonlit-pond/ghibli-day-37d453866a21.webp",
+        "night": "art/moonlit-pond/ghibli-night-355f75654bd0.webp"
+      },
+      "realistic": {
+        "day": "art/moonlit-pond/realistic-day-03c5c2b9338a.webp",
+        "night": "art/moonlit-pond/realistic-night-2e49f69c01dd.webp"
+      },
+      "cyberpunk": {
+        "day": "art/moonlit-pond/cyberpunk-day-f19c84f5f961.webp",
+        "night": "art/moonlit-pond/cyberpunk-night-bc0c71da2e0a.webp"
+      }
+    }
+  },
+  {
+    "id": "noturninha-at-the-patio-door",
+    "title": "Noturninha at the Patio Door",
+    "styles": {
+      "ghibli": {
+        "day": "art/noturninha-at-the-patio-door/ghibli-day-039a92d5e6cf.webp",
+        "night": "art/noturninha-at-the-patio-door/ghibli-night-ebaee74ed8a1.webp"
+      },
+      "realistic": {
+        "day": "art/noturninha-at-the-patio-door/realistic-day-fd8153d8bcab.webp",
+        "night": "art/noturninha-at-the-patio-door/realistic-night-938ee7f465f7.webp"
+      },
+      "cyberpunk": {
+        "day": "art/noturninha-at-the-patio-door/cyberpunk-day-cf78ecac023f.webp",
+        "night": "art/noturninha-at-the-patio-door/cyberpunk-night-e19d85fb0f4b.webp"
+      }
+    }
+  },
+  {
+    "id": "noturninha-looks-up",
+    "title": "Noturninha Looks Up",
+    "styles": {
+      "ghibli": {
+        "day": "art/noturninha-looks-up/ghibli-day-3808ef7e576f.webp",
+        "night": "art/noturninha-looks-up/ghibli-night-a6f456142248.webp"
+      },
+      "realistic": {
+        "day": "art/noturninha-looks-up/realistic-day-68428c4fdda7.webp",
+        "night": "art/noturninha-looks-up/realistic-night-e1723141f161.webp"
+      },
+      "cyberpunk": {
+        "day": "art/noturninha-looks-up/cyberpunk-day-7e33739ec8a6.webp",
+        "night": "art/noturninha-looks-up/cyberpunk-night-a9a6a79b6ec7.webp"
+      }
+    }
+  },
+  {
+    "id": "pencil-case-patrol",
+    "title": "Pencil Case Patrol",
+    "styles": {
+      "ghibli": {
+        "day": "art/pencil-case-patrol/ghibli-day-ba36667a76af.webp",
+        "night": "art/pencil-case-patrol/ghibli-night-116f382ec1cc.webp"
+      },
+      "realistic": {
+        "day": "art/pencil-case-patrol/realistic-day-10341f32b51e.webp",
+        "night": "art/pencil-case-patrol/realistic-night-faa4c8ea5b6f.webp"
+      },
+      "cyberpunk": {
+        "day": "art/pencil-case-patrol/cyberpunk-day-1f221749114e.webp",
+        "night": "art/pencil-case-patrol/cyberpunk-night-a2dfff1887f0.webp"
+      }
+    }
+  },
+  {
+    "id": "popa-on-the-gatepost",
+    "title": "Popa on the Gatepost",
+    "styles": {
+      "ghibli": {
+        "day": "art/popa-on-the-gatepost/ghibli-day-84ea92799ec4.webp",
+        "night": "art/popa-on-the-gatepost/ghibli-night-ef5ceac62e3d.webp"
+      },
+      "realistic": {
+        "day": "art/popa-on-the-gatepost/realistic-day-bb6c1874f8fe.webp",
+        "night": "art/popa-on-the-gatepost/realistic-night-4c51521b88ac.webp"
+      },
+      "cyberpunk": {
+        "day": "art/popa-on-the-gatepost/cyberpunk-day-e1704617950e.webp",
+        "night": "art/popa-on-the-gatepost/cyberpunk-night-2e6203a9de7f.webp"
+      }
+    }
+  },
+  {
+    "id": "potted-patio",
+    "title": "Potted Patio",
+    "styles": {
+      "ghibli": {
+        "day": "art/potted-patio/ghibli-day-bb007b88e66c.webp",
+        "night": "art/potted-patio/ghibli-night-04bb1a53ff14.webp"
+      },
+      "realistic": {
+        "day": "art/potted-patio/realistic-day-0244df66edc0.webp",
+        "night": "art/potted-patio/realistic-night-87234dbb3324.webp"
+      },
+      "cyberpunk": {
+        "day": "art/potted-patio/cyberpunk-day-f93bc1054219.webp",
+        "night": "art/potted-patio/cyberpunk-night-def3253699d0.webp"
+      }
+    }
+  },
+  {
+    "id": "supper-for-two",
+    "title": "Supper for Two",
+    "styles": {
+      "ghibli": {
+        "day": "art/supper-for-two/ghibli-day-9a660bb9952a.webp",
+        "night": "art/supper-for-two/ghibli-night-2fde2d016ca3.webp"
+      },
+      "realistic": {
+        "day": "art/supper-for-two/realistic-day-ab16153086b6.webp",
+        "night": "art/supper-for-two/realistic-night-4e8e6f3d73ac.webp"
+      },
+      "cyberpunk": {
+        "day": "art/supper-for-two/cyberpunk-day-15e667271a49.webp",
+        "night": "art/supper-for-two/cyberpunk-night-a10b31b2226c.webp"
+      }
+    }
+  },
+  {
+    "id": "the-clover-curl",
+    "title": "The Clover Curl",
+    "styles": {
+      "ghibli": {
+        "day": "art/the-clover-curl/ghibli-day-a080bd0cc0ab.webp",
+        "night": "art/the-clover-curl/ghibli-night-f765915c7080.webp"
+      },
+      "realistic": {
+        "day": "art/the-clover-curl/realistic-day-c92f709c312c.webp",
+        "night": "art/the-clover-curl/realistic-night-949579157bb7.webp"
+      },
+      "cyberpunk": {
+        "day": "art/the-clover-curl/cyberpunk-day-fae9c25de8bc.webp",
+        "night": "art/the-clover-curl/cyberpunk-night-816d4c491918.webp"
+      }
+    }
+  },
+  {
+    "id": "through-the-glass",
+    "title": "Through the Glass",
+    "styles": {
+      "ghibli": {
+        "day": "art/through-the-glass/ghibli-day-ea8ae11d37c5.webp",
+        "night": "art/through-the-glass/ghibli-night-552e1271e196.webp"
+      },
+      "realistic": {
+        "day": "art/through-the-glass/realistic-day-7e03ecbaa5c0.webp",
+        "night": "art/through-the-glass/realistic-night-34d0b4623b03.webp"
+      },
+      "cyberpunk": {
+        "day": "art/through-the-glass/cyberpunk-day-2da0312f7aa8.webp",
+        "night": "art/through-the-glass/cyberpunk-night-ad624b570929.webp"
+      }
+    }
+  },
+  {
+    "id": "through-the-pepper-leaves",
+    "title": "Through the Pepper Leaves",
+    "styles": {
+      "ghibli": {
+        "day": "art/through-the-pepper-leaves/ghibli-day-b6e84fe84040.webp",
+        "night": "art/through-the-pepper-leaves/ghibli-night-606991c012fa.webp"
+      },
+      "realistic": {
+        "day": "art/through-the-pepper-leaves/realistic-day-6052d7372a58.webp",
+        "night": "art/through-the-pepper-leaves/realistic-night-04b696487cb0.webp"
+      },
+      "cyberpunk": {
+        "day": "art/through-the-pepper-leaves/cyberpunk-day-a8e0500db59c.webp",
+        "night": "art/through-the-pepper-leaves/cyberpunk-night-c4cf9612fd3f.webp"
+      }
+    }
+  },
+  {
+    "id": "tigra-karsu",
+    "title": "Tigra & Karsu",
+    "styles": {
+      "ghibli": {
+        "day": "art/tigra-karsu/ghibli-day-67283fb08e02.webp",
+        "night": "art/tigra-karsu/ghibli-night-04e9810868b2.webp"
+      },
+      "realistic": {
+        "day": "art/tigra-karsu/realistic-day-9b4316436637.webp",
+        "night": "art/tigra-karsu/realistic-night-f473c54bd287.webp"
+      },
+      "cyberpunk": {
+        "day": "art/tigra-karsu/cyberpunk-day-f71a33adc1c1.webp",
+        "night": "art/tigra-karsu/cyberpunk-night-08fa5a1cc8fa.webp"
+      }
+    }
+  },
+  {
+    "id": "tiromilho-at-the-garden-step",
+    "title": "Tiromilho at the Garden Step",
+    "styles": {
+      "ghibli": {
+        "day": "art/tiromilho-at-the-garden-step/ghibli-day-0fbfdafd21ab.webp",
+        "night": "art/tiromilho-at-the-garden-step/ghibli-night-e1aece9ccb24.webp"
+      },
+      "realistic": {
+        "day": "art/tiromilho-at-the-garden-step/realistic-day-5cc98b458df2.webp",
+        "night": "art/tiromilho-at-the-garden-step/realistic-night-6f594515a615.webp"
+      },
+      "cyberpunk": {
+        "day": "art/tiromilho-at-the-garden-step/cyberpunk-day-46d5d6d4d43f.webp",
+        "night": "art/tiromilho-at-the-garden-step/cyberpunk-night-c0346a0239d3.webp"
+      }
+    }
+  },
+  {
+    "id": "veranda-siesta",
+    "title": "Veranda Siesta",
+    "styles": {
+      "ghibli": {
+        "day": "art/veranda-siesta/ghibli-day-374515908f7c.webp",
+        "night": "art/veranda-siesta/ghibli-night-9f6c227a6fb8.webp"
+      },
+      "realistic": {
+        "day": "art/veranda-siesta/realistic-day-c0b37af7908a.webp",
+        "night": "art/veranda-siesta/realistic-night-540f1b615a6c.webp"
+      },
+      "cyberpunk": {
+        "day": "art/veranda-siesta/cyberpunk-day-b6775988bcd2.webp",
+        "night": "art/veranda-siesta/cyberpunk-night-9d57bf613403.webp"
+      }
+    }
+  }
+]

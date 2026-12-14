@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Explore Paw’s cat wallpapers in Ghibli, Realistic and Cyberpunk styles. Slide between day and night.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="./paw.svg">
+<title>Paw · Wallpaper gallery</title>
+<style>
+
+*{box-sizing:border-box}
+:root{color-scheme:dark;--fg:#f7f4eb;--sub:#b5b6b2;--mint:#c4f4d6}
+body{margin:0;background:#121513;color:var(--fg);font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{height:100vh;height:100svh;max-width:2000px;min-height:500px;margin:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:16px clamp(14px,3vw,54px)}
+nav,footer,.group,.brand,button{display:flex;align-items:center}
+header{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:center;gap:12px}
+header .group{justify-self:end}
+.brand{gap:9px;font-size:23px;letter-spacing:-1px;font-weight:680}
+.brand svg{fill:var(--mint);width:29px;height:29px}
+nav{gap:10px;justify-content:center}
+button,select{cursor:pointer;color:inherit;background:transparent;border:0;font:inherit;transition:background .16s,color .16s}
+button{min-height:40px;min-width:40px;border-radius:12px;justify-content:center;gap:8px;color:var(--sub)}
+select{appearance:none;padding:6px 24px 7px 6px;text-align:center;font-size:17px;font-weight:580;letter-spacing:-.4px;max-width:100%;text-overflow:ellipsis}
+select option{background:#222}
+label{position:relative;min-width:0;max-width:42vw}
+label svg{position:absolute;top:50%;right:2px;transform:translateY(-50%);pointer-events:none}
+button svg,label svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.group{padding:4px;background:#252827;border-radius:14px}
+.group button{padding:0 12px;min-height:34px;border-radius:10px;font-size:14px;font-weight:520}
+button:hover{color:white;background:#363a39}
+button:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+button[aria-pressed=true]{background:var(--mint);color:#13251d}
+
+button:disabled{opacity:.45;cursor:default;background:none}
+figure{display:grid;place-items:center;min-height:0;min-width:0;container-type:size;margin:0;overflow:hidden;position:relative}
+#stage{position:relative;--ratio:1.777778;width:min(100cqw,calc(100cqh * var(--ratio)));aspect-ratio:var(--ratio);overflow:hidden;border-radius:14px;background:#1e2320;isolation:isolate}
+#stage canvas,#art,#left{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#stage #left{clip-path:inset(0 calc(100% - var(--split,50%)) 0 0)}
+[hidden],#stage [hidden]{display:none!important}
+figure:fullscreen{background:#090a09;width:100vw;height:100vh}
+figure:fullscreen #stage{border-radius:0}
+figure:fullscreen #stage canvas{cursor:zoom-out}
+#tools{position:absolute;right:14px;top:14px;display:flex;gap:7px;z-index:2}
+#tools button,.tag{background:#101615d9;color:#fff;border:1px solid #ffffff38;backdrop-filter:blur(10px);font-weight:550;font-size:13px}
+#tools button{transition:none;border-radius:10px;min-height:36px;min-width:36px}
+#tools button:hover{background:#28342e}
+#tools button[aria-pressed=true]{background:var(--mint);color:#10251d}
+.tag{position:absolute;bottom:16px;padding:7px 12px;border-radius:9px;pointer-events:none}
+#a{left:16px}#b{right:16px}
+#divider{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;appearance:none}
+#divider::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+#divider::-moz-range-thumb{width:1px;height:100%;border:0}
+#handle{position:absolute;left:var(--split,50%);top:0;bottom:0;width:2px;background:white;pointer-events:none;box-shadow:0 0 6px #0005}
+#handle span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;box-shadow:0 1px 12px #0004}
+#divider:focus-visible+#handle span{outline:3px solid #79f3ba;outline-offset:3px}
+#message{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none}
+#art:not([hidden])~#message{top:auto;bottom:12px;transform:translateX(-50%);color:white;background:#101615dc;border-radius:9px;padding:7px 12px}
+footer{justify-content:center;gap:10px;padding-bottom:2px}
+footer button{padding:6px 17px 6px 6px;gap:11px;font-weight:560}
+footer canvas{width:76px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#202521}
+#num{font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:1px;color:var(--sub);margin-left:10px;white-space:nowrap}
+@media(max-width:960px){
+ .group button{padding:0 10px;gap:5px}
+ .group button svg{display:none}
+}
+@media(max-width:780px){
+ main{padding:12px;min-height:360px;gap:10px;grid-template-rows:auto auto auto;align-content:center}
+ header{grid-template-columns:1fr auto;gap:10px}
+ nav{grid-column:1/-1;grid-row:2;gap:5px}
+ label{max-width:calc(100vw - 124px)}
+ select{font-size:16px}
+ #num{font-size:11px;margin-left:1px}
+ figure{height:min(calc((100vw - 24px) / var(--ratio,1.777778)),100svh - 262px);min-height:146px}
+ footer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:480px;width:100%;margin:auto;gap:4px}
+ footer button{padding:6px;flex-direction:column;gap:6px;font-size:13px}
+ footer canvas{width:100%}
+ .brand{font-size:21px}.group button{padding:0 10px}
+ #tools{top:7px;right:7px;gap:5px}
+ #tools button{min-height:30px;min-width:30px}
+ .tag{bottom:8px;font-size:11px;padding:4px 7px}
+ #a{left:8px}#b{right:8px}
+}
+@media(max-width:360px){#num{display:none}}
+@media(max-height:420px) and (max-width:780px){
+ main{min-height:310px;gap:6px;padding:6px 10px}
+ header{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}
+ .brand{font-size:0;gap:0}#num{display:none}
+ nav{grid-column:2;grid-row:1;gap:0}
+ select{font-size:14px}
+ .group button{font-size:13px;min-height:30px;padding:0 7px}
+ figure{height:calc(100svh - 110px)}
+ footer button{min-height:38px;flex-direction:row}
+ footer canvas{width:40px}
+}
+@media(max-height:540px) and (min-width:781px){main{min-height:330px;padding-block:8px;gap:6px}}
+@media(prefers-reduced-motion:reduce){button,select{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><ellipse cx="6" cy="14" rx="3.7" ry="5" transform="rotate(-27 6 14)"/><ellipse cx="13.4" cy="7.4" rx="3.6" ry="5.1"/><ellipse cx="22.6" cy="7.4" rx="3.6" ry="5.1"/><ellipse cx="30" cy="14" rx="3.7" ry="5" transform="rotate(27 30 14)"/><path d="M7 24Q18 5 29 24C33 32 26 34 21 32Q18 31 15 32C10 34 3 32 7 24"/></svg>Paw<span id="num"></span></div>
+ <nav aria-label="Scene">
+  <button id="prev" aria-label="Previous scene" title="Previous scene (←)"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <label><select id="scene" aria-label="Choose a scene"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+  <button id="next" aria-label="Next scene" title="Next scene (→)"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+ </nav>
+ <div class="group" id="times" role="group" aria-label="Time of day">
+  <button data-time="day"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Day</button>
+  <button id="compare" data-time="split" title="Compare day and night (S)" disabled><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 2v20"/></svg>Split</button>
+  <button data-time="night"><svg viewBox="0 0 24 24"><path d="M10 3a9 9 0 1 0 11 11A8.5 8.5 0 0 1 10 3Z"/></svg>Night</button>
+ </div>
+</header>
+<figure>
+ <div id="stage">
+  <div id="art" role="img" title="View full screen"></div>
+  <div id="left" aria-hidden="true" hidden></div>
+  <div id="message" role="status">Loading gallery…</div>
+  <div id="split" hidden>
+   <input id="divider" aria-label="Day on the left, Night on the right" type="range" min="0" max="100" value="50">
+   <div id="handle"><span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#12231a" stroke-width="2"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span></div>
+   <span class="tag" id="a">Day</span><span class="tag" id="b">Night</span>
+  </div>
+  <div id="tools">
+   <button id="full" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+  </div>
+ </div>
+</figure>
+<footer role="group" aria-label="Art style"></footer>
+</main>
+<script type="module" src="./gallery.js"></script>
+</body>
+</html>
